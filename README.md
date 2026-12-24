@@ -12,7 +12,8 @@ Before enabling GitHub Pages and entering the support/privacy URLs in App Store 
 
 - Replace all bracketed draft fields with the legal publisher, effective dates, and confirmed contact address. Use a working email link.
 - Confirm local saves, backup behavior, age rating, intended audience and whether any analytics, crash reporting, accounts or cloud services are included.
-- Identify the SDK, mediation partners (if any), data categories, purposes, retention, disclosures, consent flows and deletion routes. Match actual app behavior and the App Store privacy label. Check the SDK privacy manifests and applicable ATT requirements.
+- These pages describe version 1.0, which shows no ads. The Google Mobile Ads SDK is in the app but not started, so confirm the Release build makes no ad requests before publishing the no-ads and no-tracking statements. Match the App Store privacy label.
+- Before the release that turns on AdMob banner ads, restore the advertising sections: name Google AdMob, the data it collects and why, consent choices, retention and deletion routes. Publish them before that version goes live.
 - Confirm Apple's standard app EULA will be used and review the terms for the publisher's jurisdiction and distribution markets.
 - Publish the repository root through GitHub Pages, verify all three public HTTPS URLs, and add the privacy policy to both the app and App Store Connect.
 
